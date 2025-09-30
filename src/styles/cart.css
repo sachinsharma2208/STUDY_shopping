@@ -1,0 +1,43 @@
+section{
+    width: 90%;
+    margin: auto;
+    margin-top:4%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: auto;
+
+}
+
+.carts{
+    width: 250px;
+    padding: 20px;
+    background-color: antiquewhite;
+    margin-bottom:50px;
+    /* border-radius: 2px; */
+}
+
+.carts:hover{
+    box-shadow: 0 10px 10px 10px rgba(0,0,0,0.3);
+    cursor: pointer;
+
+}
+
+image_box img{
+    width: 100px;
+    height: 150px
+}
+
+.details button{
+    padding: 5px 10px;
+    border: none;
+    font-weight: bold;
+    color: aliceblue;
+    background-color: rgb(8, 61, 11);
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.details button:hover{
+    color: rgb(157, 231, 157);
+}
